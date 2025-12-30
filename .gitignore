@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.npm/
+*.log
+.DS_Store
+.env
+.idea/
+.vscode/
+# Expo
+.expo-shared/
+assets/
